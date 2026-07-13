@@ -1,0 +1,220 @@
+# =============================================================================
+# Python
+# =============================================================================
+
+# Byte-compiled / cached files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.whl
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+.coverage.*
+*.cover
+*.htmlcov
+.tox/
+nox/
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.pytype/
+.typeshed/
+*.pyi
+
+# Linting
+.flake8
+.ruff_cache/
+.mypy_cache/
+
+# =============================================================================
+# Virtual environments
+# =============================================================================
+
+venv/
+.venv/
+virtualenv/
+ve/
+.vpython/
+env/
+
+# =============================================================================
+# Project runtime (crawl output)
+# =============================================================================
+
+archive/
+test_archive/
+crawl_output/
+output/
+
+# =============================================================================
+# Log files
+# =============================================================================
+
+*.log
+*.log.*
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+
+# VSCode
+.vscode/
+.vscode/settings.json
+.vscode/launch.json
+*.code-workspace
+
+# PyCharm / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+*.un~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Nano
+*.save
+
+# =============================================================================
+# OS files
+# =============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# Temporary files
+# =============================================================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.old
+*.orig
+*.patch
+
+# =============================================================================
+# Environment / Secrets
+# =============================================================================
+
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.cert
+*.crt
+secrets/
+credentials/
+
+# =============================================================================
+# Tools
+# =============================================================================
+
+.ansible/
+.gradle/
+.sass-cache/
+*.pyc
+.ruff_cache/
+.mypy_cache/
+
+# =============================================================================
+# Docker (if applicable)
+# =============================================================================
+
+docker-compose.override.yml
+Dockerfile.*
+.docker/
+
+# =============================================================================
+# Documentation build output
+# =============================================================================
+
+docs/_build/
+docs/build/
+site/
+.opencode/
+
+*.zip
+
+AGENTS.md
